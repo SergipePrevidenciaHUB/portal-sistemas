@@ -30,13 +30,13 @@ const systems = [
   //   url: "http://172.23.41.3:5001/",
   //   color: "#22c55e",
   // },
-  // {
-  //   id: 3,
-  //   name: "Concessão",
-  //   icon: <FaFileAlt />,
-  //   url: "http://172.23.41.4:8080/",
-  //   color: "#f97316",
-  // },
+  {
+    id: 3,
+    name: "Sistema de Concessão",
+    icon: <FaFileAlt />,
+    url: "http://172.23.41.4:8080/",
+    color: "#f97316",
+  },
   {
     id: 4,
     name: "Sistema Revisão de Folha",
