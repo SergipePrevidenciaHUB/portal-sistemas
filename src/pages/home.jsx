@@ -7,7 +7,6 @@ import sisprevLogo from "../assets/sisprev logo.png";
 import edocLogo from "../assets/e-doc logo.png";
 import expressoLogo from "../assets/expresso logo.png";
 import comprasnetLogo from "../assets/comprasnet logo.png";
-import sergipeLogo from "../assets/sergipe logo.png";
 import logosei from "../assets/logosei.png";
 import brandLogo from "../assets/logo-azul.svg";
 
@@ -21,7 +20,7 @@ const generalSystems = [
   { id: "g3", name: "E-DOC", description: "Documentos e processos digitais.", icon: imageIcon(edocLogo), url: "https://edoc.se.gov.br/docflow/xhtml/docflow/geral/login.jsf" },
   { id: "g4", name: "Expresso", description: "Comunicação e correio institucional.", icon: imageIcon(expressoLogo), url: "https://expresso.se.gov.br/login.php" },
   { id: "g5", name: "ComprasNet", description: "Compras e contratações públicas.", icon: imageIcon(comprasnetLogo), url: "https://www.comprasnet.se.gov.br/" },
-  { id: "g6", name: "Sergipe Previdência", description: "Portal institucional da SergipePrevidência.", icon: imageIcon(sergipeLogo), url: "https://sergipeprevidencia.se.gov.br/" },
+  { id: "g6", name: "Sergipe Previdência", description: "Portal institucional da SergipePrevidência.", icon: imageIcon(brandLogo), url: "https://sergipeprevidencia.se.gov.br/" },
   { id: "g7", name: "SEI!", description: "Sistema Eletrônico de Informações.", icon: imageIcon(logosei), url: "https://sei.se.gov.br/sip/login.php?sigla_orgao_sistema=SE&sigla_sistema=SEI&infra_url=L3NlaS8=" },
 ];
 

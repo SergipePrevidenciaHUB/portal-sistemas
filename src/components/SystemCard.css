@@ -1,32 +1,47 @@
 .card {
   min-width: 0;
   min-height: clamp(88px, 12vh, 106px);
-  padding: 1rem 1.1rem;
+  padding: 1.05rem 1.15rem;
   display: flex;
   align-items: center;
-  gap: 0.85rem;
-  color: #222b38;
+  gap: 0.95rem;
+  color: #172033;
   text-decoration: none;
-  background: #fff;
-  border: 1px solid #cfdae7;
-  border-radius: 9px;
-  transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+  background: #ffffff;
+  border: 1px solid #dde3ea;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.05);
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
 }
 
 .card:hover {
   position: relative;
   z-index: 1;
-  color: #222b38;
-  background: #fbfdff;
-  box-shadow: inset 0 3px 0 #2858a5, 0 8px 22px rgba(40, 48, 60, 0.1);
+  color: #1d365d;
+  background: #ffffff;
+  border-color: #7ca8d5;
+  box-shadow: inset 0 3px 0 #2957a4, 0 8px 22px rgba(41, 87, 164, 0.12);
   transform: translateY(-2px);
+}
+
+.card:hover .card-title {
+  color: #2957a4;
+}
+
+.card:hover .card-icon-placeholder {
+  background: #dce8f6;
+  border-color: #91b5da;
 }
 
 .card:focus-visible {
   position: relative;
   z-index: 2;
-  outline: 3px solid rgba(40, 88, 165, 0.25);
-  outline-offset: -3px;
+  outline: 2px solid #2957a4;
+  outline-offset: 2px;
 }
 
 .card-icon-placeholder {
@@ -37,25 +52,37 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  color: #596575;
-  background: #f0f2f4;
-  border: 1px solid #d7dce2;
+  color: #2957a4;
+  background: #eef4fb;
+  border: 1px solid #bdd3eb;
   border-radius: 8px;
+  transition: background-color 150ms ease, border-color 150ms ease;
 }
 
-.card-icon-placeholder svg { font-size: 1.2rem; }
-.card-icon-image { width: 36px; height: 36px; object-fit: contain; }
+.card-icon-placeholder svg {
+  font-size: 1.25rem;
+}
+
+.card-icon-image {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
 
 .card-title {
   min-width: 0;
   margin: 0;
-  color: #202939;
-  font-size: 0.9rem;
-  font-weight: 700;
-  line-height: 1.3;
+  color: #172033;
+  font-size: 0.92rem;
+  font-weight: 650;
+  line-height: 1.35;
   text-align: left;
+  transition: color 150ms ease;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .card { transition: none; }
+  .card {
+    transition: none;
+    transform: none;
+  }
 }
