@@ -9,6 +9,7 @@ import expressoLogo from "../assets/expresso logo.png";
 import comprasnetLogo from "../assets/comprasnet logo.png";
 import logosei from "../assets/logosei.png";
 import brandLogo from "../assets/logo-azul.svg";
+import centralDemandasLogo from "../assets/central-demandas-logo.svg";
 
 const imageIcon = (src) => (
   <img src={src} alt="" className="card-icon-image" />
@@ -29,6 +30,7 @@ const specificSystems = [
   { id: 3, name: "Sistema de Concessão", description: "Acesso ao sistema de concessão.", icon: <FaFileAlt />, url: "http://172.23.41.4:8080/" },
   { id: 4, name: "Sistema Revisão de Folha", description: "Relatórios e processos de revisão de folha.", icon: <FaFileInvoice />, url: "http://ipesprevi-s004/Reports/browse/Revis%C3%A3o%20de%20Folha" },
   { id: 5, name: "Sistema de Gestão Integrada (SGI)", description: "Acesso ao ambiente integrado de gestão.", icon: <FaChartBar />, url: "http://172.23.41.3:5173/" },
+  { id: 6, name: "Central de Demandas", description: "Solicitação de novos sistemas, módulos, painéis de BI e integrações.", icon: imageIcon(centralDemandasLogo), url: "http://172.23.41.3:5174/" },
 ];
 
 function filterSystems(systems, query) {
