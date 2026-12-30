@@ -10,7 +10,7 @@ import comprasnetLogo from "../assets/comprasnet logo.png";
 import logosei from "../assets/logosei.png";
 import brandLogo from "../assets/logo-azul.svg";
 import centralDemandasLogo from "../assets/central-demandas-logo.svg";
-import acompanhamentoTransparenciaLogo from "../assets/acompanhamento-transparencia-logo.jpg";
+import acompanhamentoTransparenciaLogo from "../assets/acompanhamento-transparencia-logo.svg";
 
 const imageIcon = (src) => (
   <img src={src} alt="" className="card-icon-image" />
