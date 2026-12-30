@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Portal de Aplicações — SergipePrevidência</title>
+  <g id="symbol">
+    <!-- Top isometric roof facet (Âmbar institucional, exact 30° angles) -->
+    <polygon fill="#D58A24" points="128,18 224,73.43 128,128.86 32,73.43"/>
+    <!-- Left portal wall with carved doorway step (Azul institucional, exact 30°) -->
+    <polygon fill="#2957A4" points="28,88.43 120,141.55 120,236 74,209.44 74,158 28,131.44"/>
+    <!-- Right solid application wall (Verde institucional, exact 30°) -->
+    <polygon fill="#6F8F3D" points="228,88.43 136,141.55 136,236 228,182.88"/>
+  </g>
+</svg>
