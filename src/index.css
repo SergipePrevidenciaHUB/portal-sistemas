@@ -1,16 +1,48 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
-
 *, *::before, *::after {
   box-sizing: border-box;
 }
 
 :root {
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
-  color: #172033;
-  background-color: #f6f7f9;
+  --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Institucional SergipePrevidência */
+  --brand-blue: #2957a4;
+  --brand-blue-dark: #1b3d7a;
+  --brand-blue-soft: #eef4fc;
+  --brand-blue-border: #c5d8f1;
+  --brand-green: #6f8f3d;
+  --brand-amber: #d58a24;
+
+  /* Superfícies */
+  --bg-canvas: #eaf0f8;
+  --bg-sidebar: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f8fafd;
+  --bg-subtle: #edf1f7;
+
+  /* Tipografia e bordas */
+  --ink-primary: #141e30;
+  --ink-secondary: #4a5a72;
+  --ink-muted: #6c7c93;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Escala de raios e sombras */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-card-hover: 0 8px 20px rgba(27, 61, 122, 0.09), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --focus-ring: 0 0 0 2px #ffffff, 0 0 0 4px #2957a4;
+
+  font-family: var(--font-ui);
+  color: var(--ink-primary);
+  background-color: var(--bg-canvas);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 html, body {
@@ -18,8 +50,8 @@ html, body {
   min-height: 100vh;
   margin: 0;
   padding: 0;
-  background-color: #f6f7f9;
-  color: #172033;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
 }
 
 button, input {
@@ -27,6 +59,26 @@ button, input {
 }
 
 ::selection {
-  background: #dce8f6;
-  color: #1d365d;
+  background: var(--brand-blue-soft);
+  color: var(--brand-blue-dark);
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: var(--brand-blue);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 12px;
+  outline: none;
+  box-shadow: var(--focus-ring);
 }

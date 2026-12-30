@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Portal de Aplicações — Ícone de Aplicativo</title>
+  <defs>
+    <linearGradient id="tile-bg" gradientUnits="userSpaceOnUse" x1="128" y1="8" x2="128" y2="248">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EDF2F8"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#tile-bg)"/>
+  <rect x="10" y="10" width="236" height="236" rx="52" fill="none" stroke="#C8D6E8" stroke-width="3"/>
+  <g id="symbol" transform="translate(38.4, 38.4) scale(0.7)">
+    <polygon fill="#D58A24" points="128,18 224,73.43 128,128.86 32,73.43"/>
+    <polygon fill="#2957A4" points="28,88.43 120,141.55 120,236 74,209.44 74,158 28,131.44"/>
+    <polygon fill="#6F8F3D" points="228,88.43 136,141.55 136,236 228,182.88"/>
+  </g>
+</svg>
