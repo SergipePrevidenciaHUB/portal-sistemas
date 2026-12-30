@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { FaChartBar, FaFileAlt, FaFileInvoice, FaPhone, FaSearch, FaTimes } from "react-icons/fa";
+import { FaFileAlt, FaFileInvoice, FaPhone, FaSearch, FaTimes } from "react-icons/fa";
 import "./home.css";
 import SystemCard from "../components/SystemCard";
 import glpiLogo from "../assets/glpi logo.png";
@@ -12,6 +12,7 @@ import brandLogo from "../assets/logo-azul.svg";
 import portalLogo from "../assets/portal-logo.svg";
 import centralDemandasLogo from "../assets/central-demandas-logo.svg";
 import acompanhamentoTransparenciaLogo from "../assets/acompanhamento-transparencia-logo.svg";
+import sgiLogo from "../assets/sgi-logo.svg";
 
 const imageIcon = (src) => (
   <img src={src} alt="" className="card-icon-image" />
@@ -43,7 +44,7 @@ const specificSystems = [
     id: "spec-5",
     name: "Sistema de Gestão Integrada (SGI)",
     description: "Ambiente integrado de gestão administrativa e previdenciária.",
-    icon: <FaChartBar />,
+    icon: imageIcon(sgiLogo),
     url: "http://172.23.41.3:5173/",
   },
   {
