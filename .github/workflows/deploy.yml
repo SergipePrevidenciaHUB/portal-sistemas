@@ -1,9 +1,14 @@
-name: Deploy Portal de Sistemas
+name: Deploy Portal de Aplicações
 
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-portal-sistemas
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -12,9 +17,11 @@ jobs:
     steps:
       - name: Atualizar, Buildar e Reiniciar Portal
         run: |
+          set -e
           cd /home/agin/portal-sistemas
           git checkout -- package-lock.json || true
-          git pull origin main
-          npm install
+          git pull --ff-only origin main
+          npm ci --no-audit --no-fund || npm install --no-audit --no-fund
           npm run build
           pm2 restart portal-sistemas
+          echo "Deploy do Portal de Aplicações concluído com sucesso."
