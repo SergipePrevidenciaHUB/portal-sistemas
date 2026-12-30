@@ -10,6 +10,7 @@ import comprasnetLogo from "../assets/comprasnet logo.png";
 import logosei from "../assets/logosei.png";
 import brandLogo from "../assets/logo-azul.svg";
 import centralDemandasLogo from "../assets/central-demandas-logo.svg";
+import acompanhamentoTransparenciaLogo from "../assets/acompanhamento-transparencia-logo.svg";
 
 const imageIcon = (src) => (
   <img src={src} alt="" className="card-icon-image" />
@@ -31,6 +32,7 @@ const specificSystems = [
   { id: 4, name: "Sistema Revisão de Folha", description: "Relatórios e processos de revisão de folha.", icon: <FaFileInvoice />, url: "http://ipesprevi-s004/Reports/browse/Revis%C3%A3o%20de%20Folha" },
   { id: 5, name: "Sistema de Gestão Integrada (SGI)", description: "Acesso ao ambiente integrado de gestão.", icon: <FaChartBar />, url: "http://172.23.41.3:5173/" },
   { id: 6, name: "Central de Demandas", description: "Solicitação de novos sistemas, módulos, painéis de BI e integrações.", icon: imageIcon(centralDemandasLogo), url: "http://172.23.41.3:5174/" },
+  { id: 7, name: "Acompanhamento Transparência (PETP)", description: "Controle mensal de envio e publicação de documentos no Portal da Transparência (GERPLANEA).", icon: imageIcon(acompanhamentoTransparenciaLogo), url: "http://172.23.41.3:5175/" },
 ];
 
 function filterSystems(systems, query) {
